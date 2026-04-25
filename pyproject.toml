@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brassica-zip-classifier"
+version = "0.1.0"
+description = "Brassicaceae-calibrated metal selectivity classifier for plant ZIP transporters"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Md. Israfil Hossen", email = "israfil.crp@gmail.com"}
+]
+keywords = ["bioinformatics", "ZIP transporter", "Brassica", "metal selectivity", "biofortification"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "pandas>=2.0",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+bzc = "bzc.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Israfil-Hossen/brassica-zip-classifier"
+Issues = "https://github.com/Israfil-Hossen/brassica-zip-classifier/issues"
+
+[tool.setuptools]
+packages = ["bzc"]
+
+[tool.setuptools.package-data]
+bzc = ["data/*.tsv", "data/*.fasta"]

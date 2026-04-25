@@ -1,0 +1,13 @@
+position	expected_residue	role	property	location_description
+96	H	essential	histidine	TM II - metal coordination
+100	D	selectivity	carboxylate	Extracellular loop II-III - Fe/Mn selectivity
+103	E	selectivity	carboxylate	Extracellular loop II-III - Zn selectivity
+109	C	neutral	cysteine	TM III - not essential
+136	D	selectivity	carboxylate	TM III end - Fe/Mn selectivity
+197	H	essential	histidine	TM IV - metal coordination
+198	S	essential	hydroxyl	TM IV - metal coordination
+224	H	essential	histidine	TM V - metal coordination
+228	E	essential	carboxylate	TM V - metal coordination
+295	Y	neutral	aromatic	TM VII - strictly invariant in plant ZIPs
+300	D	neutral	carboxylate	TM VII - tolerant
+305	E	neutral	carboxylate	TM VII - tolerant

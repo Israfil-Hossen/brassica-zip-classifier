@@ -1,0 +1,39 @@
+BnZIP	Length_aa	Pfam_hits	BST_Classification	Transceptor_Classification	Final_Category	Category_Detail
+BnaA01g10240D	354	PF02535 (Zip, 50-351)	Zn-selective	Partial transceptor (H-stretch + partial regulation)	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaA02g07030D	356	PF02535 (Zip, 63-352)	BROAD (Fe/Mn/Zn-capable)	No transceptor features	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaA03g44150D	347	PF02535 (Zip, 44-344)	BROAD (Fe/Mn/Zn-capable)	Some regulatory sites	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaA03g44160D	345	PF02535 (Zip, 50-342)	BROAD (Fe/Mn/Zn-capable)	Regulatory sites only (no H-stretch)	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaA09g47880D	397	PF02535 (Zip, 56-394)	Zn-selective	H-stretch only	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaA10g03460D	357	PF02535 (Zip, 47-354)	BROAD (Fe/Mn/Zn-capable)	H-stretch only	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaC01g05220D	295	PF02535 (Zip, 1-292)	Zn-selective	Some regulatory sites	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaC01g12040D	354	PF02535 (Zip, 49-351)	Zn-selective	Partial transceptor (H-stretch + partial regulation)	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaC05g40440D	353	PF02535 (Zip, 51-350)	BROAD (Fe/Mn/Zn-capable)	H-stretch only	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaC05g49110D	357	PF02535 (Zip, 47-354)	BROAD (Fe/Mn/Zn-capable)	H-stretch only	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaC07g36010D	347	PF02535 (Zip, 44-344)	BROAD (Fe/Mn/Zn-capable)	Some regulatory sites	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaC08g42250D	396	PF02535 (Zip, 57-393)	Zn-selective	H-stretch only	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaCnng11880D	348	PF02535 (Zip, 26-345)	Zn-selective	Partial transceptor (H-stretch + partial regulation)	FUNCTIONAL_METAL_ZIP	Zn-selective
+BnaCnng46020D	335	PF02535 (Zip, 40-332)	BROAD (Fe/Mn/Zn-capable)	Regulatory sites only (no H-stretch)	FUNCTIONAL_METAL_ZIP	BROAD (Fe/Mn/Zn-capable)
+BnaAnng39890D	243	PF02535 (Zip, 50-242)	Incomplete_metal (broad capability, C-term truncated)	Regulatory sites only (no H-stretch)	FUNCTIONAL_METAL_ZIP_PARTIAL	Incomplete_metal (broad capability, C-term truncated)
+BnaC03g69030D	243	PF02535 (Zip, 47-232)	Incomplete_metal (broad capability, C-term truncated)	No transceptor features	FUNCTIONAL_METAL_ZIP_PARTIAL	Incomplete_metal (broad capability, C-term truncated)
+BnaC07g36030D	309	PF02535 (Zip, 50-278)	Incomplete_metal (broad capability, C-term truncated)	Regulatory sites only (no H-stretch)	FUNCTIONAL_METAL_ZIP_PARTIAL	Incomplete_metal (broad capability, C-term truncated)
+BnaC01g39390D	594	PF02535 (Zip, 171-295)	Brassica-unusual (K136 subfamily, function unknown)	No transceptor features	K136_PARTIAL_ZIP	Partial ZIP domain (125 aa) in 594 aa protein
+BnaC02g31200D	212	PF02535 (Zip, 49-160)	DIVERGENT (invariant residue altered)	Some regulatory sites	K136_PARTIAL_ZIP	Partial ZIP domain (112 aa) in 212 aa protein
+BnaC03g36440D	398	PF02535 (Zip, 169-293)	Brassica-unusual (K136 subfamily, function unknown)	No transceptor features	K136_PARTIAL_ZIP	Partial ZIP domain (125 aa) in 398 aa protein
+BnaCnng51530D	630	PF02535 (Zip, 203-329)	Brassica-unusual (K136 subfamily, function unknown)	No transceptor features	K136_PARTIAL_ZIP	Partial ZIP domain (127 aa) in 630 aa protein
+BnaA07g24800D	452	PF02535 (Zip, 98-448)	IAR1-like (IAA-conjugate, non-metal)	H-stretch only	IAR1_LIKE_NON_METAL	IAR1-like (IAA-conjugate, non-metal)
+BnaC06g26130D	456	PF02535 (Zip, 103-452)	IAR1-like (IAA-conjugate, non-metal)	H-stretch only	IAR1_LIKE_NON_METAL	IAR1-like (IAA-conjugate, non-metal)
+BnaA01g35000D	261	PF02535 (Zip, 14-225)	DIVERGENT (invariant residue altered)	Regulatory sites only (no H-stretch)	FUNCTIONAL_DIVERGENT	DIVERGENT (invariant residue altered)
+BnaCnng67060D	299	PF02535 (Zip, 66-296)	DIVERGENT (invariant residue altered)	Regulatory sites only (no H-stretch)	FUNCTIONAL_DIVERGENT	DIVERGENT (invariant residue altered)
+BnaA01g35010D	92	PF02535 (Zip, 3-89)	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_ZIP_FRAGMENT	Short ZIP fragment (length 92 aa)
+BnaA03g44180D	169	PF02535 (Zip, 30-133)	PSEUDOGENE/PARTIAL	Regulatory sites only (no H-stretch)	PSEUDOGENE_ZIP_FRAGMENT	Short ZIP fragment (length 169 aa)
+BnaC05g09980D	124	PF02535 (Zip, 33-117)	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_ZIP_FRAGMENT	Short ZIP fragment (length 124 aa)
+BnaA01g35030D	44	no hit	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_NO_HIT	No Pfam hit (length 44 aa, too fragmented)
+BnaA03g44170D	62	no hit	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_NO_HIT	No Pfam hit (length 62 aa, too fragmented)
+BnaC01g17930D	40	no hit	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_NO_HIT	No Pfam hit (length 40 aa, too fragmented)
+BnaC03g36450D	124	no hit	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_NO_HIT	No Pfam hit (length 124 aa, too fragmented)
+BnaC09g51890D	100	no hit	PSEUDOGENE/PARTIAL	Full transceptor (H-stretch + 2K + T/S)	PSEUDOGENE_NO_HIT	No Pfam hit (length 100 aa, too fragmented)
+BnaCnng27380D	156	no hit	PSEUDOGENE/PARTIAL	No transceptor features	PSEUDOGENE_NO_HIT	No Pfam hit (length 156 aa, too fragmented)
+BnaA07g24820D	618	PF07058 (MAP70, 52-602)	DIVERGENT (invariant residue altered)	Some regulatory sites	MISANNOTATED_NON_ZIP	Not a ZIP: hits PF07058 (MAP70)
+BnaA09g47900D	312	PF12906 (RINGv, 54-105)	DIVERGENT (invariant residue altered)	No transceptor features	MISANNOTATED_NON_ZIP	Not a ZIP: hits PF12906 (RINGv)
+BnaA10g03470D	456	PF00201 (UDPGT, 260-394)	DIVERGENT (invariant residue altered)	No transceptor features	MISANNOTATED_NON_ZIP	Not a ZIP: hits PF00201 (UDPGT)
+BnaCnng27390D	386	PF00657 (Lipase_GDSL, 36-334)	DIVERGENT (invariant residue altered)	No transceptor features	MISANNOTATED_NON_ZIP	Not a ZIP: hits PF00657 (Lipase_GDSL)
