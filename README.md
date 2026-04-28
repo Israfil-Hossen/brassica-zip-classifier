@@ -1,106 +1,71 @@
-\# brassica-zip-classifier
+# brassica-zip-classifier
 
+Pan-Brassicaceae ZIP transporter classifier with multi-domain quality control and BST functional inference.
 
+## Overview
 
-A Brassicaceae-calibrated metal selectivity classifier for plant ZIP transporter family (ZRT/IRT-like Proteins).
+This tool identifies and classifies plant ZIP transporter sequences (ZRT/IRT-like Proteins) using:
+- Pfam multi-domain quality control to filter misannotated proteins
+- BST framework residue analysis at 10 conserved coordination positions
+- Functional class assignment (BROAD, Zn-selective, Fe/Mn-selective, divergent variants)
 
+The classifier was developed and validated for pan-Brassicaceae characterization 
+across 14 species, integrating the Rogers (2000), Zhang (2017), and Dubeaux (2018) 
+frameworks. Reference data include 15 Arabidopsis thaliana ZIPs and the BbZIP 
+crystal structure.
 
+## Features
 
-\## Overview
+- **Pfam multi-domain QC**: distinguishes genuine ZIP transporters from sequences 
+  coincidentally matching the Zip domain
+- **BST classifier**: predicts functional categories from 10 coordination residues
+  (H96, D100, E103, C109, D136, H197, S198, H224, E228, Y295)
+- **Divergent subfamily detection**: identifies AT3G08650-like ancient lineage and 
+  Brassica-specific YDAK variant
+- **Bundled reference dataset**: 15 AtZIPs + BbZIP for calibration
 
+## Installation
 
-
-This tool classifies plant ZIP transporter sequences into predicted metal selectivity categories (broad Fe/Mn/Zn, Zn-selective, Fe/Mn-selective, divergent) using residue-based criteria anchored on the Rogers (2000) and Zhang (2017) coordination frameworks.
-
-
-
-The classifier was calibrated against 14 functionally characterized Arabidopsis thaliana ZIPs and validated against the AlphaFold-predicted AtIRT1 structure. External validation on rice OsZIPs documents lineage-specific tolerance, motivating the Brassicaceae-restricted scope.
-
-
-
-\## Features
-
-
-
-\- Pfam multi-domain quality control: distinguishes genuine ZIP transporters from sequences coincidentally matching the ZIP domain
-
-\- Residue-based selectivity classifier: predicts Fe/Mn/Zn capability from 12 conserved coordination positions
-
-\- Transceptor motif scanning: detects regulatory features described by Dubeaux et al. (2018)
-
-\- Reference dataset bundled: 14 AtZIPs + AtIRT1 + BbZIP for calibration
-
-
-
-\## Installation
-
-
-
-&#x20;   git clone https://github.com/Israfil-Hossen/brassica-zip-classifier.git
-
-&#x20;   cd brassica-zip-classifier
-
-&#x20;   pip install -e .
-
-
+```bash
+git clone https://github.com/Israfil-Hossen/brassica-zip-classifier.git
+cd brassica-zip-classifier
+pip install -e .
+```
 
 Requires Python 3.10 or newer.
 
+## Quick start
 
+```bash
+bzc classify --input proteins.fasta --output predictions.tsv
+```
 
-\## Quick start
-
-
-
-&#x20;   bzc classify --input proteins.fasta --output predictions.tsv
-
-
-
-\## Citation
-
-
+## Citation
 
 If you use this tool in published work, please cite:
 
+Hossen MI, Pan Y, Fei Y, Shen R, Wang R, Lan P. Pan-Brassicaceae characterization 
+of ZIP transporters identifies a novel Brassica-specific subfamily and allopolyploid 
+retention dynamics. (In preparation, 2026)
 
+A Zenodo DOI will be issued at v1.0 release coinciding with manuscript publication.
 
-Hossen et al. (in preparation). Genome-wide characterization of ZIP transporters identifies candidate determinants of Fe/Zn selectivity and cadmium exclusion in Brassica napus L.
+## References
 
+- Rogers EE, Eide DJ, Guerinot ML (2000). Altered selectivity in an Arabidopsis 
+  metal transporter. PNAS 97:12356-12360.
+- Zhang T, Liu J, Fellner M, Zhang C, Sui D, Hu J (2017). Crystal structures of a 
+  ZIP zinc transporter reveal a binuclear metal center in the transport pathway. 
+  Sci Adv 3:e1700344.
+- Dubeaux G, Neveu J, Zelazny E, Vert G (2018). Metal sensing by the IRT1 
+  transporter-receptor orchestrates its own degradation and plant metal nutrition. 
+  Mol Cell 69:953-964.
 
-
-A Zenodo DOI will be issued at v1.0 release.
-
-
-
-\## References
-
-
-
-Rogers EE, Eide DJ, Guerinot ML (2000). Altered selectivity in an Arabidopsis metal transporter. PNAS 97:12356-12360.
-
-
-
-Zhang T, Liu J, Fellner M, Zhang C, Sui D, Hu J (2017). Crystal structures of a ZIP zinc transporter reveal a binuclear metal center in the transport pathway. Sci Adv 3:e1700344.
-
-
-
-Dubeaux G, Neveu J, Zelazny E, Vert G (2018). Metal sensing by the IRT1 transporter-receptor orchestrates its own degradation and plant metal nutrition. Mol Cell 69:953-964.
-
-
-
-\## License
-
-
+## License
 
 MIT License (see LICENSE file).
 
+## Author
 
-
-\## Author
-
-
-
-Md. Israfil Hossen
-
+Md. Israfil Hossen  
 Institute of Soil Science, Chinese Academy of Sciences (CAS), Nanjing, China
-
